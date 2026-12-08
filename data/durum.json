@@ -266,7 +266,8 @@
         "erasmus.gazi.edu.tr/view/announcement/327206": "2026-11-24",
         "erasmus.gazi.edu.tr/view/announcement/327274": "2026-11-27",
         "erasmus.gazi.edu.tr/view/announcement/327409": "2026-12-03",
-        "ydyo.gazi.edu.tr/view/announcement/327454": "2026-12-04"
+        "ydyo.gazi.edu.tr/view/announcement/327454": "2026-12-04",
+        "ydyo.gazi.edu.tr/view/announcement/327534": "2026-12-08"
       },
       "taranan_kaynaklar": [
         "https://ydyo.gazi.edu.tr/view/announcement-list/1?Type=1",
@@ -496,65 +497,119 @@
         "https://www.teknofest.org/tr/duyurular/teknofest-2026-world-drone-cup-yarislari-final-siralamalari-aciklandi/": "2026-10-12",
         "https://www.teknofest.org/tr/duyurular/2026-teknofest-yapay-zeka-destekli-lojistik-anahat-optimizasyonu-yarismasi-final-siralamalari-aciklandi/": "2026-10-12",
         "https://www.teknofest.org/tr/duyurular/teknofest-2026-finansal-teknolojiler-yarismasi-final-siralamalari-aciklandi/": "2026-10-14",
-        "https://www.teknofest.org/tr/duyurular/teknofest-2026-maden-teknolojileri-yarismasi-final-siralamalari-aciklandi/": "2026-10-14"
+        "https://www.teknofest.org/tr/duyurular/teknofest-2026-maden-teknolojileri-yarismasi-final-siralamalari-aciklandi/": "2026-10-14",
+        "https://www.teknofest.org/tr/duyurular/teknofest-mavi-vatan-2027-basvurulari-basladi/": "2026-12-08"
       },
       "taranan_kaynaklar": [
         "https://www.teknofest.org/tr/content/announcements/"
       ],
-      "duyurular": [],
-      "olaylar": []
+      "duyurular": [
+        {
+          "url": "https://www.teknofest.org/tr/duyurular/teknofest-mavi-vatan-2027-basvurulari-basladi/",
+          "baslik": "07.12.2026 GENEL TEKNOFEST Mavi Vatan 2027 Başvuruları Başladı! Milli Teknoloji Hamlesi'nin denizlerdeki heyecanı yeni rotasında devam ediyor.",
+          "kategori": "basvuru",
+          "bulundu": "2026-12-08T08:05+03:00",
+          "olaylar": [
+            {
+              "tur": "basvuru_bitis",
+              "tarih": "2026-12-07",
+              "saat": null
+            },
+            {
+              "tur": "basvuru_bitis",
+              "tarih": "2027-01-10",
+              "saat": null
+            },
+            {
+              "tur": "diger",
+              "tarih": "2027-07-01",
+              "saat": null
+            }
+          ],
+          "ekler": [
+            "https://www.teknofest.org/tr/yarismalar/"
+          ],
+          "yayim": "2026-12-07"
+        }
+      ],
+      "olaylar": [
+        {
+          "tur": "basvuru_bitis",
+          "tarih": "2026-12-07",
+          "saat": null,
+          "duyuru_url": "https://www.teknofest.org/tr/duyurular/teknofest-mavi-vatan-2027-basvurulari-basladi/",
+          "duyuru_baslik": "07.12.2026 GENEL TEKNOFEST Mavi Vatan 2027 Başvuruları Başladı! Milli Teknoloji Hamlesi'nin denizlerdeki heyecanı yeni rotasında devam ediyor.",
+          "bulundu": "2026-12-08T08:05+03:00"
+        },
+        {
+          "tur": "basvuru_bitis",
+          "tarih": "2027-01-10",
+          "saat": null,
+          "duyuru_url": "https://www.teknofest.org/tr/duyurular/teknofest-mavi-vatan-2027-basvurulari-basladi/",
+          "duyuru_baslik": "07.12.2026 GENEL TEKNOFEST Mavi Vatan 2027 Başvuruları Başladı! Milli Teknoloji Hamlesi'nin denizlerdeki heyecanı yeni rotasında devam ediyor.",
+          "bulundu": "2026-12-08T08:05+03:00"
+        },
+        {
+          "tur": "diger",
+          "tarih": "2027-07-01",
+          "saat": null,
+          "duyuru_url": "https://www.teknofest.org/tr/duyurular/teknofest-mavi-vatan-2027-basvurulari-basladi/",
+          "duyuru_baslik": "07.12.2026 GENEL TEKNOFEST Mavi Vatan 2027 Başvuruları Başladı! Milli Teknoloji Hamlesi'nin denizlerdeki heyecanı yeni rotasında devam ediyor.",
+          "bulundu": "2026-12-08T08:05+03:00"
+        }
+      ]
     }
   },
   "kaynaklar": {
     "https://mediko.gazi.edu.tr/view/announcement-list/1?Type=1": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-07T17:05+03:00"
+      "son_basari": "2026-12-08T08:05+03:00"
     },
     "https://odm.gazi.edu.tr/view/announcement-list/1?Type=1": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-07T17:05+03:00"
+      "son_basari": "2026-12-08T08:05+03:00"
     },
     "https://gazi.edu.tr/view/announcement-list/1?type=1": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-07T17:05+03:00"
+      "son_basari": "2026-12-08T08:05+03:00"
     },
     "https://mediko.gazi.edu.tr/view/announcement-list?id=1&type=1&SearchString=i%C5%9Fkur": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-07T17:05+03:00"
+      "son_basari": "2026-12-08T08:05+03:00"
     },
     "https://ydyo.gazi.edu.tr/view/announcement-list/1?Type=1": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-07T17:05+03:00"
+      "son_basari": "2026-12-08T08:05+03:00"
     },
     "https://erasmus.gazi.edu.tr/view/announcement-list/1?Type=1": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-07T17:05+03:00"
+      "son_basari": "2026-12-08T08:05+03:00"
     },
     "https://ydyo.gazi.edu.tr/view/announcement-list?id=1&type=1&SearchString=erasmus": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-07T17:05+03:00"
+      "son_basari": "2026-12-08T08:05+03:00"
     },
     "https://beltek.gazi.edu.tr/Content/Index/Kurs-Takvimi": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-07T17:05+03:00"
+      "son_basari": "2026-12-08T08:05+03:00"
     },
     "https://beltek.gazi.edu.tr/": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-07T17:05+03:00"
+      "son_basari": "2026-12-08T08:05+03:00"
     },
     "https://www.teknofest.org/tr/content/announcements/": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-07T17:05+03:00",
+      "son_basari": "2026-12-08T08:05+03:00",
       "son_hata_zamani": "2026-12-02T08:05+03:00"
     }
   },
@@ -566,6 +621,6 @@
     "beltek|basvuru_bitis|2026-11-17|3|09:00": "2026-11-14T09:05+03:00",
     "beltek|basvuru_bitis|2026-11-17|1|09:00": "2026-11-16T09:05+03:00"
   },
-  "son_kontrol": "2026-12-07T17:05+03:00",
+  "son_kontrol": "2026-12-08T08:05+03:00",
   "son_ozet_haftasi": "2026-W49"
 }
