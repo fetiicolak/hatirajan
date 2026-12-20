@@ -5,7 +5,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 from hatirajan import depo, hatirlatma, kontrol
-from hatirajan.cekici import CekmeHatasi, Duyuru, DuyuruDetayi, engel_sayfasi_mi, takvim_satirlari
+from hatirajan.cekici import CekmeHatasi, Duyuru, DuyuruDetayi, Oturum, engel_sayfasi_mi, takvim_satirlari
 from hatirajan.metin import ilgili_mi, kategori
 from hatirajan.tarihler import tarihleri_ayikla
 from hatirajan.zaman import TR
@@ -66,6 +66,15 @@ class TarihAyiklama(unittest.TestCase):
         self.assertEqual(ozet(tarihleri_ayikla("Başvurular 20 Şubat'a kadar devam ediyor.", date(2027, 1, 23))),
                          [("basvuru_bitis", "2027-02-20", None)])
 
+    def test_takvim_tablosunda_sonuc_gunu_son_basvuru_sayilmaz(self):
+        # Gazi Erasmus staj duyurusu (2026-11-24) yapısı: üstte son başvuru, altta takvim tablosu
+        metin = ("⏰ Son başvuru: 14 Aralık 2026, saat 23.59 Başvurular Turna Portal üzerinden yapılır. "
+                 "Ön inceleme sonuçları 25 Aralık 2026 tarihinde açıklanır. "
+                 "Takvim 24 Kasım 2026 Başvurular başladı 14 Aralık 2026 23.59 Son başvuru günü "
+                 "25 Aralık 2026 Ön inceleme sonuçları açıklanır 7 Ocak 2027 Kesin sonuçlar açıklanır")
+        bitisler = [o["tarih"] for o in tarihleri_ayikla(metin, date(2026, 11, 24)) if o["tur"] == "basvuru_bitis"]
+        self.assertEqual(bitisler, ["2026-12-14"])
+
     def test_alakasiz_eski_tarih_atilir(self):
         metin = "08.03.2012 tarihli yönetmelik uyarınca sonuçlar 20 Ekim 2026'da ilan edilecektir."
         self.assertEqual(ozet(tarihleri_ayikla(metin, date(2026, 10, 1))), [("sonuc", "2026-10-20", None)])
@@ -80,6 +89,10 @@ class Metin(unittest.TestCase):
         self.assertTrue(ilgili_mi("3 Mart 2026 Değişim Programları (Erasmus vb.) Yabancı Dil Yeterlik Sınavı", ERASMUS_ANAHTAR))
         self.assertFalse(ilgili_mi("22 Eylül 2026 DGS ... Hazırlık Yeterlik (Muafiyet) Sınavı Salonları", ERASMUS_ANAHTAR))
         self.assertFalse(ilgili_mi("2025 Erasmus KA131 Personel Hareketliliği Sonuçları", ERASMUS_ANAHTAR))
+
+    def test_yildiz_butun_duyurulari_kapsar(self):
+        self.assertTrue(ilgili_mi("Güz Dönemi Final Sınav Takvimi", ["*"]))
+        self.assertFalse(ilgili_mi("Personel Toplantısı", ["*"], ["personel"]))
 
     def test_dislanan(self):
         self.assertFalse(ilgili_mi("İŞKUR Gençlik Programı Sigorta İşlemleri", ["iskur"], ["sigorta"]))
@@ -222,6 +235,29 @@ class Kontrol(unittest.TestCase):
         self.assertFalse(kontrol.kontrol_zamani_mi({"son_kontrol": "2026-09-30T08:07+03:00"}, z("2026-09-30T16:37")))
         self.assertTrue(kontrol.kontrol_zamani_mi({"son_kontrol": "2026-09-30T08:07+03:00"}, z("2026-09-30T17:07")))
 
+    def test_sik_kontrol_ara_taramasi(self):
+        """Yarım saatlik ara taramada yalnızca sik_kontrol görevi taranır; rapor ve son_kontrol değişmez."""
+        ybs = "https://ubf-ybs.gazi.edu.tr/"
+        self.ayar["ayarlar"]["tarama_raporu"] = {"aktif": True}
+        self.ayar["gorevler"].append({"id": "ybs", "ad": "YBS Duyuruları", "kaynaklar": [ybs],
+                                      "anahtar_kelimeler": ["*"], "sik_kontrol": True, "hatirlatmalar": []})
+        eski_detay = {self.eski.url: ("Oryantasyon 2 Ekim 2026'da yapıldı.", "2026-09-20")}
+        self.calistir(SahteOturum([self.eski], eski_detay), 2026, 12, 21, 8)  # günlük tarama: ilk kez
+        self.assertEqual(len(self.giden), 1)  # eski duyuru sessiz; yalnızca günlük rapor
+        self.assertIn("Tarama tamamlandı", self.giden[0])
+        self.giden.clear()
+        son_kontrol, son_basari = self.durum["son_kontrol"], self.durum["kaynaklar"][ybs]["son_basari"]
+
+        yeni = Duyuru("https://ubf-ybs.gazi.edu.tr/view/announcement/9", "Bahar Dönemi Ders Programı")
+        kontrol.calistir(self.ayar, self.durum, datetime(2026, 12, 21, 10, 35, tzinfo=TR), self.giden.append,
+                         SahteOturum([yeni, self.eski], {yeni.url: ("Program ektedir.", "2026-12-21")}), yalnizca_sik=True)
+        self.assertEqual(len(self.giden), 1)  # yalnızca YBS duyurusu, rapor yok
+        self.assertIn("Bahar Dönemi Ders Programı", self.giden[0])
+        self.assertIn("ubf-ybs.gazi.edu.tr/view/announcement/9", self.durum["gorevler"]["ybs"]["gorulen"])
+        self.assertNotIn("ubf-ybs.gazi.edu.tr/view/announcement/9", self.durum["gorevler"]["erasmus"]["gorulen"])
+        self.assertEqual(self.durum["son_kontrol"], son_kontrol)
+        self.assertEqual(self.durum["kaynaklar"][ybs]["son_basari"], son_basari)
+
     def test_tarama_raporu_acikken_her_taramada_gelir(self):
         self.ayar["ayarlar"]["tarama_raporu"] = {"aktif": True}
         self.calistir(SahteOturum([self.eski], {}), 2026, 9, 23, 8)
@@ -287,6 +323,28 @@ class Takvim(unittest.TestCase):
                     if o["tur"] == "basvuru_bitis"}
         self.assertTrue(bitisler["2026-11-17"])
         self.assertFalse(bitisler["2026-11-20"])
+
+
+class DuyuruDetayiOkuma(unittest.TestCase):
+    """Gazi'de tarih kutusu içeriği sarar, TEKNOFEST'te içeriğin içindedir; iki durumda da metin kalmalı."""
+
+    def oku(self, html):
+        oturum = Oturum()
+        oturum.html_al = lambda url, tarayici=False: html
+        return oturum.duyuru_detayi(Duyuru("https://ornek.edu.tr/view/announcement/1", "Başlık"))
+
+    def test_gazi_tarih_kutusu_icerigi_sariyor(self):
+        d = self.oku('<div class="subpage-date-div">24 Kasım 2026 | 00:00 <div class="subpage-content-txt">'
+                     "Son başvuru: 14 Aralık 2026, saat 23.59</div></div>")
+        self.assertEqual(d.yayim, "2026-11-24")
+        self.assertIn("14 Aralık 2026", d.metin)
+
+    def test_teknofest_tarih_kutusu_metinden_cikar(self):
+        d = self.oku('<div class="borderCardMob"><p>Başvurular 20 Şubat 2027 tarihine kadar.</p>'
+                     '<p class="dateText">07.12.2026</p></div>')
+        self.assertEqual(d.yayim, "2026-12-07")
+        self.assertIn("20 Şubat 2027", d.metin)
+        self.assertNotIn("07.12.2026", d.metin)
 
 
 class Yapilandirma(unittest.TestCase):

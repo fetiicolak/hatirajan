@@ -21,7 +21,14 @@ Belirli web sayfalarını her gün otomatik kontrol eden, beklenen bir duyuru/ba
   - Aynı değişiklikle tarih ayıklayıcı düzeltildi: tek başvuru tarihinde tarihe en yakın "başla" ya da "son başvuru/kadar" ipucu karar veriyor.
   - Yayım tarihi kutusu artık metinden çıkarılıyor; sayısal biçim (`gg.aa.yyyy`) de okunuyor.
 - ✅ Başvuru linki alanı eklendi (2026-10-11); panel önizlemesinde alan ve kaydetme doğrulandı.
-**Son güncelleme:** 2026-10-11
+- 🐞 **Gerileme düzeltildi (2026-12-20):** 8 Ekim'deki TEKNOFEST değişikliği tarih kutusunu metinden siliyordu.
+  - Gazi'de `.subpage-date-div` içeriği sardığı için bu, Gazi duyurularının **bütün metnini** sildi. 8 Eki – 20 Ara arası Gazi duyuruları yalnızca başlıktaki tarihle işlendi.
+  - Örnek etki: 20 Eki "İŞKUR Gençlik Programı Başvuruları Başladı" tarihsiz bildirildi, hatırlatma kurulmadı.
+  - Düzeltme: kutu yalnızca içeriğin *içindeyse* siliniyor. Testler: `DuyuruDetayiOkuma`.
+  - Aynı gün ek kural: aynı tarih hem sonuç hem son başvuru çıkarsa son başvuru atılıyor. Sebep: takvim tablolarında etiket tarihten sonra geliyor.
+- Kullanıcı 2026-12-20'de panelden İŞKUR, Erasmus dil sınavı ve BELTEK görevlerini sildi. Aktif görevler: `teknofest`, `gazi-erasmus-basvuru`, `gazi-ybs` (sık kontrol).
+- ✅🔲 Erasmus başvuru ve YBS görevleri eklendi (2026-12-20). İkisi de yerelde kuru denemeyle doğrulandı (günlük ve ara tarama yolları). Canlıda ilk YBS duyurusu bekleniyor.
+**Son güncelleme:** 2026-12-20
 
 ## Gereksinimler (kullanıcının istekleri)
 ✅ = kodlandı ve test edildi · ✅✅ = canlıda doğrulandı · ✅🔲 = canlı doğrulama bekliyor
@@ -39,14 +46,23 @@ Belirli web sayfalarını her gün otomatik kontrol eden, beklenen bir duyuru/ba
 - ✅ R12 — Son başvurudan 3 gün ve 1 gün önce hatırlatma.
 - ✅✅ R13 — Kontrol paneli (GitHub Pages): görev ekle/sil, hatırlatma kuralları, özel hatırlatmalar, bulunan tarihler, "Şimdi kontrol et".
 - ✅ R14 — Görev ekleme Telegram'dan değil (Telegram yalnızca bildirim).
-- ✅ R15 — Haftalık özet (Pazar 20:00, panelden değiştirilebilir).
+- ✅✅ R15 — Haftalık özet (Pazar 20:00, panelden değiştirilebilir).
 - ✅ R16 — Başvuru, sınav, sınav yeri/salon, sonuç/kura duyurularının hepsi bildirilir (kategori simgeleriyle).
 - ✅ R17 — Görev başına hatırlatma sayısı panelden serbestçe artırılıp azaltılır (her satır = bir mesaj).
 - ✅ R18 — Hiçbir maddi yük yok (otel-fiyat-takip ile aynı yaklaşım).
 - ✅ R19 — Varsayılan kurallar: başvuru başlangıcı olay günü 09:00, son başvuru 3 ve 1 gün önce 09:00, sınav 1 gün önce 20:00.
 - ✅✅ R21 — BELTEK kurs kayıt tarihleri takibi (görev `beltek`, 2026-10-07): kayıt takvimi tablosu okunur, yeni/değişen dönemler tek mesajda bildirilir, kayıt başlangıcından 1 gün önce 20:00 ve o gün 08:30 hatırlatılır (kontenjan sırayla dolduğu için).
 - ✅ R22 — TEKNOFEST üniversite öğrencisi yarışmaları başvuru takibi (görev `teknofest`, 2026-10-08): duyurularda "başvuru" / "üniversite öğrencileri" geçenler bildirilir. Hatırlatmalar: başlangıç günü 09:00, son başvurudan 7, 3 ve 1 gün önce 09:00.
-- ✅ R23 — Görev başına başvuru linki (`basvuru_linki`, panelden düzenlenir, 2026-10-11). Yeni duyuru, kayıt takvimi ve başvuru hatırlatmalarına "📝 Başvuru: <link>" satırı olarak eklenir. BELTEK için `/PreRegistration/Home`, TEKNOFEST için yarışmalar sayfası tanımlı. İŞKUR için `https://genclik.iskur.gov.tr/` tanımlı (2026-10-11); adres Gazi'nin 2025 duyurusundan alındı, yerelden çözülmüyor. Erasmus için kalıcı link yok: form her dönem duyurudaki drive.gazi.edu.tr linkinden açılıyor, o link duyuru mesajına 📎 olarak ekleniyor. Haftalık özette de görev başına "📝 Başvuru" satırı var.
+- ✅✅ R23 — Görev başına başvuru linki (canlıda doğrulandı: 2026-10-11 deneme özetinde linkler göründü) (`basvuru_linki`, panelden düzenlenir, 2026-10-11). Yeni duyuru, kayıt takvimi ve başvuru hatırlatmalarına "📝 Başvuru: <link>" satırı olarak eklenir. BELTEK için `/PreRegistration/Home`, TEKNOFEST için yarışmalar sayfası tanımlı. İŞKUR için `https://genclik.iskur.gov.tr/` tanımlı (2026-10-11); adres Gazi'nin 2025 duyurusundan alındı, yerelden çözülmüyor. Erasmus için kalıcı link yok: form her dönem duyurudaki drive.gazi.edu.tr linkinden açılıyor, o link duyuru mesajına 📎 olarak ekleniyor. Haftalık özette de görev başına "📝 Başvuru" satırı var.
+- ✅ R24 — Gazi Erasmus+ öğrenci başvurularının (öğrenim/staj hareketliliği) başladığını takip et (görev `gazi-erasmus-basvuru`, 2026-12-20).
+  - Kaynak: erasmus.gazi.edu.tr duyuru listesi.
+  - Anahtar kelimeler: `hareketliliği & başvuru`, `erasmus & başvuru`. Dışlananlar: `personel`, `kısa dönem doktora`.
+  - Başvuru linki: Turna Portal (`turnaportal.ua.gov.tr`).
+  - Hatırlatmalar: başlangıç günü 09:00, son başvurudan 7, 3 ve 1 gün önce 09:00.
+- ✅ R25 — Gazi YBS bölümü ana sayfasındaki bütün duyurular, yeni duyuru gelir gelmez bildirilsin (görev `gazi-ybs`, 2026-12-20).
+  - Kaynak: `https://ubf-ybs.gazi.edu.tr/` (Uygulamalı Bilimler Fakültesi YBS).
+  - Anahtar kelime `*` (bütün duyurular).
+  - `sik_kontrol: true`: her `otomatik` çalıştırmada, yani yarım saatte bir taranır. Panelde "Yarım saatte bir kontrol et" kutusu.
 - ✅ R20 — Her taramadan sonra (08:00 / 17:00) kısa rapor, yeni bilgi yoksa da gelir ("yeni bilgi yok"); panelden kapatılabilir (`ayarlar.tarama_raporu.aktif`, 2026-09-29).
 
 ## Alınan kararlar
@@ -64,6 +80,7 @@ Belirli web sayfalarını her gün otomatik kontrol eden, beklenen bir duyuru/ba
 | Saat dilimi | Sabit UTC+3 (`hatirajan/zaman.py`), tzdata bağımlılığı yok |
 | Tarama raporu | `ayarlar.tarama_raporu.aktif` (config'te açık; anahtar yoksa kapalı). Görev başına yeni duyuru sayısı + okunamayan kaynak sayısı |
 | Takvim kaynağı | `{"url": …, "tur": "takvim"}`: sayfadaki tablo satırlarından ilk iki tarih kayıt başlangıcı/bitişi sayılır (`cekici.takvim_satirlari`). Dönem başına tarihler `gorevler.<id>.takvim`'de saklanır; değişirse eski tarih `gecersiz`. Duyuru yolundaki "60 gün içinde uzatma" kuralı burada uygulanmaz, çünkü ardışık dönemleri yanlışlıkla geçersiz sayardı. İlk taramada da gelecek dönemler bildirilir |
+| Sık kontrol | Görevde `sik_kontrol: true` varsa, günlük tarama saati gelmemiş `otomatik` çalıştırmalarda yalnızca bu görevler taranır (`kontrol.calistir(..., yalnizca_sik=True)`). Bu ara taramalar tarama raporu göndermez, `son_kontrol`'ü ve kaynakların `son_basari` zamanını değiştirmez. Böylece durum dosyası yalnızca yeni duyuru gelince commit edilir. Anahtar kelime `*` = bütün duyurular (`metin.ilgili_mi`) |
 | İlk tarama | Kaynağın ilk taramasında eski duyurular sessizce "görüldü" sayılır; yalnızca gelecek tarihli ilgili duyuru bildirilir |
 | Kurulum sırası | 1) Claude kodu yazdı + yerel test ✅ 2) Kullanıcı: bot, repo, Secrets, Pages, panel anahtarı 3) Birlikte uçtan uca test |
 
@@ -78,7 +95,7 @@ hatirajan/hatirlatma.py  # kural planlama, vadesi gelen hatırlatma (36 saat tol
 hatirajan/bildirim.py    # Telegram (otel-fiyat-takip/src/bildirim.py'den uyarlandı)
 hatirajan/depo.py        # config/gorevler.json ve data/durum.json okuma/yazma
 docs/                    # panel: index.html, app.js (planla() Python ile aynı mantık), style.css
-tests/test_hatirajan.py  # 28 test; tests/ornekler/ gerçek Gazi duyuru metinleri, beltek_takvim.html + panel_durum.json (panel önizleme)
+tests/test_hatirajan.py  # 33 test; tests/ornekler/ gerçek Gazi duyuru metinleri, beltek_takvim.html + panel_durum.json (panel önizleme)
 .claude/launch.json      # "panel" önizleme sunucusu (http://localhost:8765/docs/?yerel=ornek)
 ```
 
@@ -89,6 +106,13 @@ Yol: `C:\Projeler\Fiyat Takip Uygulaması` · GitHub: `fetiicolak/otel-fiyat-tak
 Gazi'nin tüm birim siteleri aynı CMS: liste `…/view/announcement-list/1?Type=1` (sayfa başına 6 duyuru; sayfa N: `?id=N&type=1`), arama `?id=1&type=1&SearchString=<kelime>`, detay `/view/announcement/<id>`. Statik HTML, ETag/Last-Modified yok.
 - **İŞKUR Gençlik Programı**: mediko, odm, gazi.edu.tr ana liste + `mediko…SearchString=işkur`. Anahtar: `iskur`, `gençlik programı`. Gazi, başvuru/kura/sonuç duyurularını SKS (mediko) sitesinde yayımlıyor. `genclik.iskur.gov.tr` yerelden çözümlenmedi, kaynak değil.
 - **Erasmus dil sınavı**: ydyo, erasmus + `ydyo…SearchString=erasmus`. Anahtar: `yabancı dil yeterlik & değişim`, `yabancı dil yeterlik & erasmus`, `erasmus & dil sınav`. Sınav yılda 2 kez (Mart, Kasım); başvuru formu linki duyurunun içinde (drive.gazi.edu.tr).
+- **YBS bölümü** (2026-12-20): `ubf-ybs.gazi.edu.tr` (fakülte sitesi ubf.gazi.edu.tr'den bulundu; `ybs.gazi.edu.tr` yok). Ana sayfada son 7 duyuru, Gazi CMS.
+- **Erasmus+ öğrenci başvuruları** (2026-12-20 incelendi):
+  - Duyurular erasmus.gazi.edu.tr listesinde. Başvurular Türkiye Ulusal Ajansı'nın Turna Portal'ından yapılıyor; elden başvuru alınmıyor.
+  - 2026 staj hareketliliği: 24 Kas – 14 Ara 2026 23:59; ön inceleme sonucu 25 Ara, kesin sonuç 7 Oca 2027.
+  - Başvuru koşullarından biri yabancı dil puanının en az 50 olması (Erasmus dil sınavı).
+  - Öğrenim hareketliliği başvuruları ayrı duyuruyla açılıyor.
+  - Arama sayfası (`SearchString=başvuru`) yerelden zaman aşımına uğradı, kaynak yapılmadı.
 - **BELTEK** (Gazi Mesleki Teknik Eğitim Kursları, ücretsiz; 2026-10-07 incelendi): ayrı site `beltek.gazi.edu.tr`, farklı CMS.
   - Yıllık takvim `…/Content/Index/Kurs-Takvimi` sayfasında tablo olarak yayımlanıyor.
   - 2 aylık dönemler: 127 (kayıt 9–17 Kas 2026), 128 (11–19 Oca 2027), 129 (15–23 Mar 2027), 130 (3–11 May 2027).

@@ -71,6 +71,82 @@
         }
       ],
       "ozel_hatirlatmalar": []
+    },
+    {
+      "id": "gazi-erasmus-basvuru",
+      "ad": "Gazi Erasmus+ Başvuruları",
+      "aktif": true,
+      "basvuru_linki": "https://turnaportal.ua.gov.tr/",
+      "kaynaklar": [
+        "https://erasmus.gazi.edu.tr/view/announcement-list/1?Type=1"
+      ],
+      "anahtar_kelimeler": [
+        "hareketliliği & başvuru",
+        "erasmus & başvuru"
+      ],
+      "dislanan_kelimeler": [
+        "personel",
+        "kısa dönem doktora"
+      ],
+      "hatirlatmalar": [
+        {
+          "olay": "basvuru_baslangic",
+          "gun_once": 0,
+          "saat": "09:00"
+        },
+        {
+          "olay": "basvuru_bitis",
+          "gun_once": 7,
+          "saat": "09:00"
+        },
+        {
+          "olay": "basvuru_bitis",
+          "gun_once": 3,
+          "saat": "09:00"
+        },
+        {
+          "olay": "basvuru_bitis",
+          "gun_once": 1,
+          "saat": "09:00"
+        }
+      ],
+      "ozel_hatirlatmalar": []
+    },
+    {
+      "id": "gazi-ybs",
+      "ad": "Gazi YBS Duyuruları",
+      "aktif": true,
+      "sik_kontrol": true,
+      "kaynaklar": [
+        "https://ubf-ybs.gazi.edu.tr/"
+      ],
+      "anahtar_kelimeler": [
+        "*"
+      ],
+      "dislanan_kelimeler": [],
+      "hatirlatmalar": [
+        {
+          "olay": "basvuru_baslangic",
+          "gun_once": 0,
+          "saat": "09:00"
+        },
+        {
+          "olay": "basvuru_bitis",
+          "gun_once": 3,
+          "saat": "09:00"
+        },
+        {
+          "olay": "basvuru_bitis",
+          "gun_once": 1,
+          "saat": "09:00"
+        },
+        {
+          "olay": "sinav",
+          "gun_once": 1,
+          "saat": "20:00"
+        }
+      ],
+      "ozel_hatirlatmalar": []
     }
   ]
 }

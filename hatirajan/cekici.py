@@ -165,8 +165,10 @@ class Oturum:
         icerik = next((corba.select_one(s) for s in ICERIK_SECICILERI if corba.select_one(s)), corba.body)
         tarih_kutusu = next((corba.select_one(s) for s in TARIH_SECICILERI if corba.select_one(s)), None)
         yayim = yayim_tarihi(tarih_kutusu.get_text(" ", strip=True)[:40]) if tarih_kutusu else None
-        if tarih_kutusu:
-            tarih_kutusu.decompose()  # yayım tarihi metindeki tarihlerle karışmasın
+        # Yayım tarihi metindeki tarihlerle karışmasın; ama Gazi'de tarih kutusu içeriği sarıyor,
+        # orada silmek bütün metni götürür: yalnızca içeriğin içindeki kutu silinir (TEKNOFEST).
+        if tarih_kutusu and icerik is not None and tarih_kutusu in icerik.descendants:
+            tarih_kutusu.decompose()
         ekler = [urljoin(duyuru.url, a["href"]) for a in icerik.find_all("a", href=True)
                  if not a["href"].startswith("mailto:")] if icerik else []
         return DuyuruDetayi(

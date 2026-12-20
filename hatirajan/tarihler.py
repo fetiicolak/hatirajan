@@ -173,10 +173,14 @@ def tarihleri_ayikla(metin: str, referans: date) -> list[dict]:
     # belirli türde bir olayla aynı güne düşen "diğer" tarihler atılır
     en_erken = date.fromordinal(referans.toordinal() - 120).isoformat()
     en_gec = date.fromordinal(referans.toordinal() + 400).isoformat()
+    # Takvim tablolarında ("14 Aralık Son başvuru günü 25 Aralık Ön inceleme sonuçları") etiket tarihten
+    # sonra gelir; sonuç günü yanlışlıkla son başvuru da sayılabiliyor: aynı gün ikisi varsa sonuç kazanır.
     belirli_gunler = {o["tarih"] for o in olaylar.values() if o["tur"] != "diger"}
+    sonuc_gunleri = {o["tarih"] for o in olaylar.values() if o["tur"] == "sonuc"}
     sonuc = [o for o in olaylar.values()
              if en_erken <= o["tarih"] <= en_gec
-             and not (o["tur"] == "diger" and o["tarih"] in belirli_gunler)]
+             and not (o["tur"] == "diger" and o["tarih"] in belirli_gunler)
+             and not (o["tur"] == "basvuru_bitis" and o["tarih"] in sonuc_gunleri)]
     return sorted(sonuc, key=lambda o: (o["tarih"], o["tur"]))
 
 

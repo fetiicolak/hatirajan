@@ -49,6 +49,9 @@ def main() -> int:
     if arg.islem == "kontrol" or (arg.islem == "otomatik" and kontrol.kontrol_zamani_mi(durum, simdi)):
         kontrol.calistir(ayar, durum, simdi, gonder)
         print(f"Kontrol tamamlandı: {simdi:%Y-%m-%d %H:%M}")
+    elif arg.islem == "otomatik" and any(g.get("sik_kontrol") and g.get("aktif", True) for g in ayar["gorevler"]):
+        kontrol.calistir(ayar, durum, simdi, gonder, yalnizca_sik=True)
+        print(f"Sık kontrol tamamlandı: {simdi:%Y-%m-%d %H:%M}")
     if arg.islem in ("hatirlat", "otomatik"):
         sayi = hatirlatma.hatirlatmalari_isle(ayar, durum, simdi, gonder)
         print(f"{sayi} hatırlatma gönderildi.")

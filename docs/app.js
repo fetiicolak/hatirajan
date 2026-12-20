@@ -189,6 +189,7 @@ function cizGorevler() {
         <div class="izgara" style="margin-top:14px">
           <label>Görev adı <input data-f="ad" value="${kacis(g.ad)}"></label>
           <label class="yatay"><input type="checkbox" data-f="aktif"${g.aktif === false ? "" : " checked"}> Takip açık</label>
+          <label class="yatay"><input type="checkbox" data-f="sik_kontrol"${g.sik_kontrol ? " checked" : ""}> Yarım saatte bir kontrol et (yeni duyuru hemen gelsin)</label>
         </div>
 
         <h3>Bulunan tarihler</h3>
@@ -234,7 +235,7 @@ function cizGorevler() {
           <input type="url" data-f="basvuru_linki" value="${kacis(g.basvuru_linki || "")}" placeholder="https://…" spellcheck="false"></label>
         <label>Kaynak sayfalar (her satıra bir link)
           <textarea data-f="kaynaklar" spellcheck="false">${kacis(kaynaklar)}</textarea></label>
-        <label>Anahtar kelimeler (her satıra bir tane; “a &amp; b” = ikisi birden geçmeli)
+        <label>Anahtar kelimeler (her satıra bir tane; “a &amp; b” = ikisi birden geçmeli; “*” = bütün duyurular)
           <textarea data-f="anahtar_kelimeler">${kacis((g.anahtar_kelimeler || []).join("\n"))}</textarea></label>
         <label>Dışlanan kelimeler (başlıkta geçerse yok sayılır)
           <textarea data-f="dislanan_kelimeler">${kacis((g.dislanan_kelimeler || []).join("\n"))}</textarea></label>

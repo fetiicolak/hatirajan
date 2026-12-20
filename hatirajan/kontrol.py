@@ -101,11 +101,14 @@ def _kaynak_hatasi(durum: dict, url: str, hata: CekmeHatasi, simdi: datetime, go
         kd["uyari_gonderildi"] = True
 
 
-def _kaynak_basarili(durum: dict, url: str, simdi: datetime, gonder) -> None:
+def _kaynak_basarili(durum: dict, url: str, simdi: datetime, gonder, zaman_yaz: bool = True) -> None:
+    """zaman_yaz=False: ara (sık) taramada son_basari yazılmaz; yoksa durum dosyası her yarım saatte commit edilirdi."""
     kd = durum["kaynaklar"].setdefault(url, {})
     if kd.get("uyari_gonderildi"):
         gonder(f"✅ <b>Kaynak yeniden okunabiliyor</b>\n{html.escape(url)}")
-    kd.update(hata_sayisi=0, uyari_gonderildi=False, son_basari=simdi.isoformat(timespec="minutes"))
+    kd.update(hata_sayisi=0, uyari_gonderildi=False)
+    if zaman_yaz or "son_basari" not in kd:
+        kd["son_basari"] = simdi.isoformat(timespec="minutes")
     kd.pop("son_hata", None)
 
 
@@ -205,12 +208,14 @@ def _tarama_raporu(sonuclar: list[tuple[str, int, int]], simdi: datetime) -> str
     return "\n".join(satirlar)
 
 
-def calistir(ayar: dict, durum: dict, simdi: datetime, gonder, oturum: Oturum | None = None) -> None:
+def calistir(ayar: dict, durum: dict, simdi: datetime, gonder, oturum: Oturum | None = None,
+             yalnizca_sik: bool = False) -> None:
+    """yalnizca_sik: ara çalıştırma; yalnızca "sik_kontrol" görevleri taranır, rapor gönderilmez."""
     oturum = oturum or Oturum()
     bugun = simdi.date().isoformat()
     sonuclar = []
     for gorev in ayar["gorevler"]:
-        if not gorev.get("aktif", True):
+        if not gorev.get("aktif", True) or (yalnizca_sik and not gorev.get("sik_kontrol")):
             continue
         gd = depo.gorev_durumu(durum, gorev["id"])
         yeni = hatali = 0
@@ -226,7 +231,7 @@ def calistir(ayar: dict, durum: dict, simdi: datetime, gonder, oturum: Oturum | 
                 _kaynak_hatasi(durum, url, e, simdi, gonder)
                 hatali += 1
                 continue
-            _kaynak_basarili(durum, url, simdi, gonder)
+            _kaynak_basarili(durum, url, simdi, gonder, zaman_yaz=not yalnizca_sik)
             if takvim:
                 yeni += _takvimi_isle(gorev, gd, url, satirlar, simdi, gonder)
                 continue
@@ -246,6 +251,8 @@ def calistir(ayar: dict, durum: dict, simdi: datetime, gonder, oturum: Oturum | 
         gd["gorulen"] = {k: v for k, v in gd["gorulen"].items() if v >= sinir}
         sonuclar.append((gorev["ad"], yeni, hatali))
 
+    if yalnizca_sik:
+        return  # günlük taramanın raporu ve son_kontrol zamanı ara çalıştırmadan etkilenmez
     if ayar.get("ayarlar", {}).get("tarama_raporu", {}).get("aktif") and sonuclar:
         gonder(_tarama_raporu(sonuclar, simdi))
     durum["son_kontrol"] = simdi.isoformat(timespec="minutes")

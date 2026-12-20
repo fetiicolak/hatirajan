@@ -26,6 +26,8 @@ def ilgili_mi(baslik: str, anahtar_kelimeler: list[str], dislanan: list[str] | N
     if any(sadelestir(d) in sade for d in (dislanan or []) if d.strip()):
         return False
     for kelime in anahtar_kelimeler:
+        if kelime.strip() == "*":  # bütün duyurular (dışlananlar hariç)
+            return True
         parcalar = [sadelestir(p) for p in kelime.split("&") if p.strip()]
         if parcalar and all(p in sade for p in parcalar):
             return True
