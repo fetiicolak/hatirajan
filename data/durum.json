@@ -576,6 +576,27 @@
           "bulundu": "2026-12-08T08:05+03:00"
         }
       ]
+    },
+    "gazi-ybs": {
+      "gorulen": {
+        "ubf-ybs.gazi.edu.tr/view/announcement/326211": "2026-12-20",
+        "ubf-ybs.gazi.edu.tr/view/announcement/326212": "2026-12-20",
+        "ubf-ybs.gazi.edu.tr/view/announcement/326270": "2026-12-20",
+        "ubf-ybs.gazi.edu.tr/view/announcement/326271": "2026-12-20",
+        "ubf-ybs.gazi.edu.tr/view/announcement/326526": "2026-12-20",
+        "ubf-ybs.gazi.edu.tr/view/announcement/326861": "2026-12-20",
+        "ubf-ybs.gazi.edu.tr/view/announcement/327162": "2026-12-20",
+        "ubf-ybs.gazi.edu.tr/view/announcement/327247": "2026-12-20",
+        "ubf-ybs.gazi.edu.tr/view/announcement/327466": "2026-12-20",
+        "ubf-ybs.gazi.edu.tr/view/announcement/327555": "2026-12-20",
+        "ubf-ybs.gazi.edu.tr/view/announcement/327586": "2026-12-20",
+        "ubf-ybs.gazi.edu.tr/view/announcement/327904": "2026-12-20"
+      },
+      "taranan_kaynaklar": [
+        "https://ubf-ybs.gazi.edu.tr/"
+      ],
+      "duyurular": [],
+      "olaylar": []
     }
   },
   "kaynaklar": {
@@ -629,6 +650,11 @@
       "uyari_gonderildi": false,
       "son_basari": "2026-12-20T17:05+03:00",
       "son_hata_zamani": "2026-12-02T08:05+03:00"
+    },
+    "https://ubf-ybs.gazi.edu.tr/": {
+      "hata_sayisi": 0,
+      "uyari_gonderildi": false,
+      "son_basari": "2026-12-20T17:35+03:00"
     }
   },
   "gonderilen_hatirlatmalar": {
