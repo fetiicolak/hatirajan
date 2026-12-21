@@ -597,6 +597,137 @@
       ],
       "duyurular": [],
       "olaylar": []
+    },
+    "gazi-erasmus-basvuru": {
+      "gorulen": {
+        "erasmus.gazi.edu.tr/view/announcement/323775": "2026-12-21",
+        "erasmus.gazi.edu.tr/view/announcement/323845": "2026-12-21",
+        "erasmus.gazi.edu.tr/view/announcement/324536": "2026-12-21",
+        "erasmus.gazi.edu.tr/view/announcement/324562": "2026-12-21",
+        "erasmus.gazi.edu.tr/view/announcement/324729": "2026-12-21",
+        "erasmus.gazi.edu.tr/view/announcement/324783": "2026-12-21",
+        "erasmus.gazi.edu.tr/view/announcement/326484": "2026-12-21",
+        "erasmus.gazi.edu.tr/view/announcement/326507": "2026-12-21",
+        "erasmus.gazi.edu.tr/view/announcement/327197": "2026-12-21",
+        "erasmus.gazi.edu.tr/view/announcement/327206": "2026-12-21",
+        "erasmus.gazi.edu.tr/view/announcement/327409": "2026-12-21",
+        "erasmus.gazi.edu.tr/view/announcement/327870": "2026-12-21"
+      },
+      "taranan_kaynaklar": [
+        "https://erasmus.gazi.edu.tr/view/announcement-list/1?Type=1"
+      ],
+      "duyurular": [
+        {
+          "url": "https://erasmus.gazi.edu.tr/view/announcement/327206?type=1&title=2026-proje-donemi-erasmus-lisans-yuksek-lisans-uzun-donem-doktora-staj-hareketliligi-basvurulari-baslamistir",
+          "baslik": "2026 Proje Dönemi Erasmus+ Lisans-Yüksek Lisans – Uzun Dönem Doktora Staj Hareketliliği başvuruları başlamıştır.",
+          "kategori": "basvuru",
+          "bulundu": "2026-12-21T08:05+03:00",
+          "olaylar": [
+            {
+              "tur": "sinav",
+              "tarih": "2026-11-03",
+              "saat": null
+            },
+            {
+              "tur": "basvuru_baslangic",
+              "tarih": "2026-11-24",
+              "saat": null
+            },
+            {
+              "tur": "basvuru_baslangic",
+              "tarih": "2026-12-04",
+              "saat": null
+            },
+            {
+              "tur": "basvuru_bitis",
+              "tarih": "2026-12-14",
+              "saat": "23:59"
+            },
+            {
+              "tur": "sonuc",
+              "tarih": "2026-12-25",
+              "saat": null
+            },
+            {
+              "tur": "sonuc",
+              "tarih": "2027-01-07",
+              "saat": null
+            },
+            {
+              "tur": "sonuc",
+              "tarih": "2027-01-15",
+              "saat": null
+            }
+          ],
+          "ekler": [
+            "https://turnaportal.ua.gov.tr/",
+            "https://webupload.gazi.edu.tr/upload/460/2026/11/24/1996d124-5284-4947-88ca-3426d055639e-lisans-yuksek-lisans-2026-projesi-revizyon.pdf",
+            "https://gazi.edu.tr/Download?link=https://webupload.gazi.edu.tr/upload/460/2025/11/10/ed23a445-9f51-4008-8139-15e1527e1943-zorunlu-staj-uygunluk-ve-onay-formu.docx&fileName=ed23a445-9f51-4008-8139-15e1527e1943-zorunlu-staj-uygunluk-ve-onay-formu.docx",
+            "https://erasmus.gazi.edu.tr/view/page/34676",
+            "https://www.osym.gov.tr/esdegerlikler",
+            "https://erasmus.gazi.edu.tr/view/page/251328"
+          ],
+          "yayim": "2026-11-24"
+        }
+      ],
+      "olaylar": [
+        {
+          "tur": "sinav",
+          "tarih": "2026-11-03",
+          "saat": null,
+          "duyuru_url": "https://erasmus.gazi.edu.tr/view/announcement/327206?type=1&title=2026-proje-donemi-erasmus-lisans-yuksek-lisans-uzun-donem-doktora-staj-hareketliligi-basvurulari-baslamistir",
+          "duyuru_baslik": "2026 Proje Dönemi Erasmus+ Lisans-Yüksek Lisans – Uzun Dönem Doktora Staj Hareketliliği başvuruları başlamıştır.",
+          "bulundu": "2026-12-21T08:05+03:00"
+        },
+        {
+          "tur": "basvuru_baslangic",
+          "tarih": "2026-11-24",
+          "saat": null,
+          "duyuru_url": "https://erasmus.gazi.edu.tr/view/announcement/327206?type=1&title=2026-proje-donemi-erasmus-lisans-yuksek-lisans-uzun-donem-doktora-staj-hareketliligi-basvurulari-baslamistir",
+          "duyuru_baslik": "2026 Proje Dönemi Erasmus+ Lisans-Yüksek Lisans – Uzun Dönem Doktora Staj Hareketliliği başvuruları başlamıştır.",
+          "bulundu": "2026-12-21T08:05+03:00"
+        },
+        {
+          "tur": "basvuru_baslangic",
+          "tarih": "2026-12-04",
+          "saat": null,
+          "duyuru_url": "https://erasmus.gazi.edu.tr/view/announcement/327206?type=1&title=2026-proje-donemi-erasmus-lisans-yuksek-lisans-uzun-donem-doktora-staj-hareketliligi-basvurulari-baslamistir",
+          "duyuru_baslik": "2026 Proje Dönemi Erasmus+ Lisans-Yüksek Lisans – Uzun Dönem Doktora Staj Hareketliliği başvuruları başlamıştır.",
+          "bulundu": "2026-12-21T08:05+03:00"
+        },
+        {
+          "tur": "basvuru_bitis",
+          "tarih": "2026-12-14",
+          "saat": "23:59",
+          "duyuru_url": "https://erasmus.gazi.edu.tr/view/announcement/327206?type=1&title=2026-proje-donemi-erasmus-lisans-yuksek-lisans-uzun-donem-doktora-staj-hareketliligi-basvurulari-baslamistir",
+          "duyuru_baslik": "2026 Proje Dönemi Erasmus+ Lisans-Yüksek Lisans – Uzun Dönem Doktora Staj Hareketliliği başvuruları başlamıştır.",
+          "bulundu": "2026-12-21T08:05+03:00"
+        },
+        {
+          "tur": "sonuc",
+          "tarih": "2026-12-25",
+          "saat": null,
+          "duyuru_url": "https://erasmus.gazi.edu.tr/view/announcement/327206?type=1&title=2026-proje-donemi-erasmus-lisans-yuksek-lisans-uzun-donem-doktora-staj-hareketliligi-basvurulari-baslamistir",
+          "duyuru_baslik": "2026 Proje Dönemi Erasmus+ Lisans-Yüksek Lisans – Uzun Dönem Doktora Staj Hareketliliği başvuruları başlamıştır.",
+          "bulundu": "2026-12-21T08:05+03:00"
+        },
+        {
+          "tur": "sonuc",
+          "tarih": "2027-01-07",
+          "saat": null,
+          "duyuru_url": "https://erasmus.gazi.edu.tr/view/announcement/327206?type=1&title=2026-proje-donemi-erasmus-lisans-yuksek-lisans-uzun-donem-doktora-staj-hareketliligi-basvurulari-baslamistir",
+          "duyuru_baslik": "2026 Proje Dönemi Erasmus+ Lisans-Yüksek Lisans – Uzun Dönem Doktora Staj Hareketliliği başvuruları başlamıştır.",
+          "bulundu": "2026-12-21T08:05+03:00"
+        },
+        {
+          "tur": "sonuc",
+          "tarih": "2027-01-15",
+          "saat": null,
+          "duyuru_url": "https://erasmus.gazi.edu.tr/view/announcement/327206?type=1&title=2026-proje-donemi-erasmus-lisans-yuksek-lisans-uzun-donem-doktora-staj-hareketliligi-basvurulari-baslamistir",
+          "duyuru_baslik": "2026 Proje Dönemi Erasmus+ Lisans-Yüksek Lisans – Uzun Dönem Doktora Staj Hareketliliği başvuruları başlamıştır.",
+          "bulundu": "2026-12-21T08:05+03:00"
+        }
+      ]
     }
   },
   "kaynaklar": {
@@ -628,7 +759,7 @@
     "https://erasmus.gazi.edu.tr/view/announcement-list/1?Type=1": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-20T08:05+03:00"
+      "son_basari": "2026-12-21T08:05+03:00"
     },
     "https://ydyo.gazi.edu.tr/view/announcement-list?id=1&type=1&SearchString=erasmus": {
       "hata_sayisi": 0,
@@ -648,13 +779,13 @@
     "https://www.teknofest.org/tr/content/announcements/": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-20T17:05+03:00",
+      "son_basari": "2026-12-21T08:05+03:00",
       "son_hata_zamani": "2026-12-02T08:05+03:00"
     },
     "https://ubf-ybs.gazi.edu.tr/": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-20T17:35+03:00"
+      "son_basari": "2026-12-21T08:05+03:00"
     }
   },
   "gonderilen_hatirlatmalar": {
@@ -668,6 +799,6 @@
     "beltek|basvuru_baslangic|2026-12-14|0|08:30": "2026-12-14T08:35+03:00",
     "beltek|basvuru_bitis|2026-12-22|3|09:00": "2026-12-19T09:05+03:00"
   },
-  "son_kontrol": "2026-12-20T17:05+03:00",
+  "son_kontrol": "2026-12-21T08:05+03:00",
   "son_ozet_haftasi": "2026-W51"
 }
