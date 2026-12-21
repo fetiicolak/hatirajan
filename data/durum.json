@@ -590,12 +590,23 @@
         "ubf-ybs.gazi.edu.tr/view/announcement/327466": "2026-12-20",
         "ubf-ybs.gazi.edu.tr/view/announcement/327555": "2026-12-20",
         "ubf-ybs.gazi.edu.tr/view/announcement/327586": "2026-12-20",
-        "ubf-ybs.gazi.edu.tr/view/announcement/327904": "2026-12-20"
+        "ubf-ybs.gazi.edu.tr/view/announcement/327904": "2026-12-20",
+        "ubf-ybs.gazi.edu.tr/view/announcement/327932": "2026-12-21"
       },
       "taranan_kaynaklar": [
         "https://ubf-ybs.gazi.edu.tr/"
       ],
-      "duyurular": [],
+      "duyurular": [
+        {
+          "url": "https://ubf-ybs.gazi.edu.tr/view/announcement/327932?type=1&item=seminer-teknolojiyle-deger-uretmek",
+          "baslik": "Seminer: Teknolojiyle Değer Üretmek",
+          "kategori": "duyuru",
+          "bulundu": "2026-12-21T13:05+03:00",
+          "olaylar": [],
+          "ekler": [],
+          "yayim": "2026-12-21"
+        }
+      ],
       "olaylar": []
     },
     "gazi-erasmus-basvuru": {
