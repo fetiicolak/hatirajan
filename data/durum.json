@@ -516,12 +516,30 @@
         "https://www.teknofest.org/tr/duyurular/2026-teknofest-yapay-zeka-destekli-lojistik-anahat-optimizasyonu-yarismasi-final-siralamalari-aciklandi/": "2026-10-12",
         "https://www.teknofest.org/tr/duyurular/teknofest-2026-finansal-teknolojiler-yarismasi-final-siralamalari-aciklandi/": "2026-10-14",
         "https://www.teknofest.org/tr/duyurular/teknofest-2026-maden-teknolojileri-yarismasi-final-siralamalari-aciklandi/": "2026-10-14",
-        "https://www.teknofest.org/tr/duyurular/teknofest-mavi-vatan-2027-basvurulari-basladi/": "2026-12-08"
+        "https://www.teknofest.org/tr/duyurular/teknofest-mavi-vatan-2027-basvurulari-basladi/": "2026-12-08",
+        "https://www.teknofest.org/tr/duyurular/teknofest-2027-gonullu-degerlendirici-uye-basvurulari-basladi/": "2026-12-24"
       },
       "taranan_kaynaklar": [
         "https://www.teknofest.org/tr/content/announcements/"
       ],
       "duyurular": [
+        {
+          "url": "https://www.teknofest.org/tr/duyurular/teknofest-2027-gonullu-degerlendirici-uye-basvurulari-basladi/",
+          "baslik": "24.12.2026 GENEL TEKNOFEST 2027 Gönüllü Değerlendirici Üye Başvuruları Başladı! TEKNOFEST 2027’nin Teknoloji Yarışmaları değerlendirme süreçlerinde görev alacak değerlendirici üye…",
+          "kategori": "basvuru",
+          "bulundu": "2026-12-24T17:05+03:00",
+          "olaylar": [
+            {
+              "tur": "basvuru_bitis",
+              "tarih": "2026-12-24",
+              "saat": null
+            }
+          ],
+          "ekler": [
+            "https://t3kys.com/tr/programs/list/13906/"
+          ],
+          "yayim": "2026-12-24"
+        },
         {
           "url": "https://www.teknofest.org/tr/duyurular/teknofest-mavi-vatan-2027-basvurulari-basladi/",
           "baslik": "07.12.2026 GENEL TEKNOFEST Mavi Vatan 2027 Başvuruları Başladı! Milli Teknoloji Hamlesi'nin denizlerdeki heyecanı yeni rotasında devam ediyor.",
@@ -557,7 +575,16 @@
           "saat": null,
           "duyuru_url": "https://www.teknofest.org/tr/duyurular/teknofest-mavi-vatan-2027-basvurulari-basladi/",
           "duyuru_baslik": "07.12.2026 GENEL TEKNOFEST Mavi Vatan 2027 Başvuruları Başladı! Milli Teknoloji Hamlesi'nin denizlerdeki heyecanı yeni rotasında devam ediyor.",
-          "bulundu": "2026-12-08T08:05+03:00"
+          "bulundu": "2026-12-08T08:05+03:00",
+          "gecersiz": true
+        },
+        {
+          "tur": "basvuru_bitis",
+          "tarih": "2026-12-24",
+          "saat": null,
+          "duyuru_url": "https://www.teknofest.org/tr/duyurular/teknofest-2027-gonullu-degerlendirici-uye-basvurulari-basladi/",
+          "duyuru_baslik": "24.12.2026 GENEL TEKNOFEST 2027 Gönüllü Değerlendirici Üye Başvuruları Başladı! TEKNOFEST 2027’nin Teknoloji Yarışmaları değerlendirme süreçlerinde görev alacak değerlendirici üye…",
+          "bulundu": "2026-12-24T17:05+03:00"
         },
         {
           "tur": "basvuru_bitis",
@@ -780,7 +807,7 @@
     "https://erasmus.gazi.edu.tr/view/announcement-list/1?Type=1": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-24T08:05+03:00"
+      "son_basari": "2026-12-24T17:05+03:00"
     },
     "https://ydyo.gazi.edu.tr/view/announcement-list?id=1&type=1&SearchString=erasmus": {
       "hata_sayisi": 0,
@@ -800,13 +827,13 @@
     "https://www.teknofest.org/tr/content/announcements/": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-24T08:05+03:00",
+      "son_basari": "2026-12-24T17:05+03:00",
       "son_hata_zamani": "2026-12-02T08:05+03:00"
     },
     "https://ubf-ybs.gazi.edu.tr/": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-24T08:05+03:00"
+      "son_basari": "2026-12-24T17:05+03:00"
     }
   },
   "gonderilen_hatirlatmalar": {
@@ -818,8 +845,9 @@
     "beltek|basvuru_bitis|2026-11-17|1|09:00": "2026-11-16T09:05+03:00",
     "beltek|basvuru_baslangic|2026-12-14|1|20:00": "2026-12-13T20:05+03:00",
     "beltek|basvuru_baslangic|2026-12-14|0|08:30": "2026-12-14T08:35+03:00",
-    "beltek|basvuru_bitis|2026-12-22|3|09:00": "2026-12-19T09:05+03:00"
+    "beltek|basvuru_bitis|2026-12-22|3|09:00": "2026-12-19T09:05+03:00",
+    "teknofest|basvuru_bitis|2026-12-24|1|09:00": "2026-12-24T17:05+03:00"
   },
-  "son_kontrol": "2026-12-24T08:05+03:00",
+  "son_kontrol": "2026-12-24T17:05+03:00",
   "son_ozet_haftasi": "2026-W51"
 }
