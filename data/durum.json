@@ -807,7 +807,7 @@
     "https://erasmus.gazi.edu.tr/view/announcement-list/1?Type=1": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-25T08:05+03:00"
+      "son_basari": "2026-12-25T17:05+03:00"
     },
     "https://ydyo.gazi.edu.tr/view/announcement-list?id=1&type=1&SearchString=erasmus": {
       "hata_sayisi": 0,
@@ -827,13 +827,13 @@
     "https://www.teknofest.org/tr/content/announcements/": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-25T08:05+03:00",
+      "son_basari": "2026-12-25T17:05+03:00",
       "son_hata_zamani": "2026-12-02T08:05+03:00"
     },
     "https://ubf-ybs.gazi.edu.tr/": {
       "hata_sayisi": 0,
       "uyari_gonderildi": false,
-      "son_basari": "2026-12-25T08:05+03:00"
+      "son_basari": "2026-12-25T17:05+03:00"
     }
   },
   "gonderilen_hatirlatmalar": {
@@ -848,6 +848,6 @@
     "beltek|basvuru_bitis|2026-12-22|3|09:00": "2026-12-19T09:05+03:00",
     "teknofest|basvuru_bitis|2026-12-24|1|09:00": "2026-12-24T17:05+03:00"
   },
-  "son_kontrol": "2026-12-25T08:05+03:00",
+  "son_kontrol": "2026-12-25T17:05+03:00",
   "son_ozet_haftasi": "2026-W51"
 }
