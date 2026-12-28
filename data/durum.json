@@ -619,12 +619,32 @@
         "ubf-ybs.gazi.edu.tr/view/announcement/327586": "2026-12-20",
         "ubf-ybs.gazi.edu.tr/view/announcement/327904": "2026-12-20",
         "ubf-ybs.gazi.edu.tr/view/announcement/327932": "2026-12-21",
-        "ubf-ybs.gazi.edu.tr/view/announcement/328043": "2026-12-24"
+        "ubf-ybs.gazi.edu.tr/view/announcement/328043": "2026-12-24",
+        "ubf-ybs.gazi.edu.tr/view/announcement/328118": "2026-12-28"
       },
       "taranan_kaynaklar": [
         "https://ubf-ybs.gazi.edu.tr/"
       ],
       "duyurular": [
+        {
+          "url": "https://ubf-ybs.gazi.edu.tr/view/announcement/328118?type=1&item=29rektorluk-kupasi-basvurulari",
+          "baslik": "29.Rektörlük Kupası Başvuruları",
+          "kategori": "basvuru",
+          "bulundu": "2026-12-28T11:35+03:00",
+          "olaylar": [
+            {
+              "tur": "basvuru_bitis",
+              "tarih": "2027-01-14",
+              "saat": null
+            }
+          ],
+          "ekler": [
+            "https://webupload.gazi.edu.tr/upload/1068/2026/12/28/acf49872-eb22-47c1-9326-ed3022f4954f-29rektorluk-halisaha-futbol.pdf",
+            "https://webupload.gazi.edu.tr/upload/1068/2026/12/28/955ae4d4-b9f6-43df-b06c-37718e2710fe-29rektorluk-3x3-basketbol.pdf",
+            "https://webupload.gazi.edu.tr/upload/1068/2026/12/28/2cbbd7b5-5ee2-4fee-a25c-60ecb8b36981-29rektorluk-futbol-o-g-renci.pdf"
+          ],
+          "yayim": "2026-12-28"
+        },
         {
           "url": "https://ubf-ybs.gazi.edu.tr/view/announcement/328043?type=1&item=sosyal-transkript-basvuru-takvimi-aciklandi",
           "baslik": "Sosyal Transkript Başvuru Takvimi Açıklandı",
@@ -644,7 +664,16 @@
           "yayim": "2026-12-21"
         }
       ],
-      "olaylar": []
+      "olaylar": [
+        {
+          "tur": "basvuru_bitis",
+          "tarih": "2027-01-14",
+          "saat": null,
+          "duyuru_url": "https://ubf-ybs.gazi.edu.tr/view/announcement/328118?type=1&item=29rektorluk-kupasi-basvurulari",
+          "duyuru_baslik": "29.Rektörlük Kupası Başvuruları",
+          "bulundu": "2026-12-28T11:35+03:00"
+        }
+      ]
     },
     "gazi-erasmus-basvuru": {
       "gorulen": {
